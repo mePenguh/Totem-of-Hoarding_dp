@@ -2,6 +2,6 @@
   "pack": {
     "description": "Hold this new totem to keep your stuff when you die!",
     "min_format": [121,0],
-    "max_format": [121,0]
+    "max_format": [129,0]
   }
 }
